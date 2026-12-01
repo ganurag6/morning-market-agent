@@ -5182,5 +5182,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-11-30",
+    "picks": [
+      {
+        "ticker": "SMCI",
+        "price": 23.78,
+        "confidence": 76,
+        "confidence_level": "HIGH",
+        "dip_score": 5.29,
+        "tier": "A",
+        "expected_bounce": "+10-29% in 20-40 days"
+      },
+      {
+        "ticker": "AMAT",
+        "price": 331.63,
+        "confidence": 72,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.09,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      },
+      {
+        "ticker": "MU",
+        "price": 690.46,
+        "confidence": 72,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.08,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
