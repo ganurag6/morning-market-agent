@@ -5215,5 +5215,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-02",
+    "picks": [
+      {
+        "ticker": "NVDA",
+        "price": 156.67,
+        "confidence": 60,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.52,
+        "tier": "B",
+        "expected_bounce": "+8-13% in 20-40 days"
+      },
+      {
+        "ticker": "MS",
+        "price": 174.82,
+        "confidence": 59,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.26,
+        "tier": "B",
+        "expected_bounce": "+8-16% in 20-40 days"
+      },
+      {
+        "ticker": "HPE",
+        "price": 46.67,
+        "confidence": 59,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.1,
+        "tier": "B",
+        "expected_bounce": "+8-20% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
