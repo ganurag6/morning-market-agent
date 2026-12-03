@@ -5248,5 +5248,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-03",
+    "picks": [
+      {
+        "ticker": "MS",
+        "price": 173.54,
+        "confidence": 70,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.79,
+        "tier": "B",
+        "expected_bounce": "+8-16% in 20-40 days"
+      },
+      {
+        "ticker": "ORCL",
+        "price": 106.62,
+        "confidence": 62,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.15,
+        "tier": "B",
+        "expected_bounce": "+8-14% in 20-40 days"
+      },
+      {
+        "ticker": "GS",
+        "price": 843.17,
+        "confidence": 62,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.36,
+        "tier": "B",
+        "expected_bounce": "+8-18% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
