@@ -5314,5 +5314,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-07",
+    "picks": [
+      {
+        "ticker": "SMCI",
+        "price": 23.08,
+        "confidence": 72,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.88,
+        "tier": "A",
+        "expected_bounce": "+10-29% in 20-40 days"
+      },
+      {
+        "ticker": "MS",
+        "price": 167.29,
+        "confidence": 69,
+        "confidence_level": "MEDIUM",
+        "dip_score": 7.49,
+        "tier": "B",
+        "expected_bounce": "+8-16% in 20-40 days"
+      },
+      {
+        "ticker": "ORCL",
+        "price": 94.8,
+        "confidence": 67,
+        "confidence_level": "MEDIUM",
+        "dip_score": 8.36,
+        "tier": "B",
+        "expected_bounce": "+8-14% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
