@@ -5446,5 +5446,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-12",
+    "picks": [
+      {
+        "ticker": "DELL",
+        "price": 300.8,
+        "confidence": 71,
+        "confidence_level": "MEDIUM",
+        "dip_score": 7.11,
+        "tier": "A",
+        "expected_bounce": "+10-31% in 20-40 days"
+      },
+      {
+        "ticker": "CEG",
+        "price": 225.93,
+        "confidence": 70,
+        "confidence_level": "MEDIUM",
+        "dip_score": 7.54,
+        "tier": "B",
+        "expected_bounce": "+8-19% in 20-40 days"
+      },
+      {
+        "ticker": "AMD",
+        "price": 420.28,
+        "confidence": 70,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.8,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
