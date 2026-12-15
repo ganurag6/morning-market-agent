@@ -5479,5 +5479,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-15",
+    "picks": [
+      {
+        "ticker": "MS",
+        "price": 160.43,
+        "confidence": 76,
+        "confidence_level": "HIGH",
+        "dip_score": 8.52,
+        "tier": "B",
+        "expected_bounce": "+8-16% in 20-40 days"
+      },
+      {
+        "ticker": "JPM",
+        "price": 294.09,
+        "confidence": 75,
+        "confidence_level": "HIGH",
+        "dip_score": 9.79,
+        "tier": "B",
+        "expected_bounce": "+8-10% in 20-40 days"
+      },
+      {
+        "ticker": "SMCI",
+        "price": 21.2,
+        "confidence": 75,
+        "confidence_level": "HIGH",
+        "dip_score": 7.07,
+        "tier": "A",
+        "expected_bounce": "+10-29% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
