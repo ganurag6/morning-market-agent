@@ -5545,5 +5545,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-17",
+    "picks": [
+      {
+        "ticker": "WMT",
+        "price": 119.39,
+        "confidence": 61,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.97,
+        "tier": "B",
+        "expected_bounce": "+8-15% in 20-40 days"
+      },
+      {
+        "ticker": "JPM",
+        "price": 300.7,
+        "confidence": 59,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.37,
+        "tier": "B",
+        "expected_bounce": "+8-10% in 20-40 days"
+      },
+      {
+        "ticker": "XOM",
+        "price": 149.62,
+        "confidence": 58,
+        "confidence_level": "MEDIUM",
+        "dip_score": 7.36,
+        "tier": "B",
+        "expected_bounce": "+8-16% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
