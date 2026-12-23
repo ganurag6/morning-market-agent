@@ -5626,5 +5626,20 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-23",
+    "picks": [
+      {
+        "ticker": "AMAT",
+        "price": 297.93,
+        "confidence": 71,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.0,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
