@@ -5719,5 +5719,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2026-12-30",
+    "picks": [
+      {
+        "ticker": "AMAT",
+        "price": 291.13,
+        "confidence": 73,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.01,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      },
+      {
+        "ticker": "MU",
+        "price": 698.22,
+        "confidence": 59,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.91,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      },
+      {
+        "ticker": "MS",
+        "price": 164.37,
+        "confidence": 57,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.01,
+        "tier": "B",
+        "expected_bounce": "+8-16% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
