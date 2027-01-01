@@ -5785,5 +5785,38 @@
       }
     ],
     "outcomes": {}
+  },
+  {
+    "date": "2027-01-01",
+    "picks": [
+      {
+        "ticker": "AMAT",
+        "price": 286.24,
+        "confidence": 68,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.58,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      },
+      {
+        "ticker": "MU",
+        "price": 680.03,
+        "confidence": 60,
+        "confidence_level": "MEDIUM",
+        "dip_score": 6.09,
+        "tier": "A",
+        "expected_bounce": "+10-40% in 20-40 days"
+      },
+      {
+        "ticker": "TSM",
+        "price": 339.09,
+        "confidence": 60,
+        "confidence_level": "MEDIUM",
+        "dip_score": 5.29,
+        "tier": "A",
+        "expected_bounce": "+10-28% in 20-40 days"
+      }
+    ],
+    "outcomes": {}
   }
 ]
